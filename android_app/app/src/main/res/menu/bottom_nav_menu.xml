@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_reports"
+        android:title="DASHBOARD" />
+    <item
+        android:id="@+id/nav_workers"
+        android:icon="@drawable/ic_attendance"
+        android:title="WORKERS" />
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/ic_time"
+        android:title="HISTORY" />
+</menu>

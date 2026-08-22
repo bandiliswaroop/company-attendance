@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+
+# Android and Gradle build output
+android_app/.gradle/
+android_app/**/build/
+android_app/.idea/
+android_app/local.properties
+
+# IDE and local tool state
+.idea/
+.vscode/
+supabase/.temp/
+
+# Archives and temporary files
+*.zip
+*.log
+*.iml

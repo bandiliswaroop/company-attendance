@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Attendance System</string>
+    <string-array name="indian_cities">
+        <item>Ahmedabad</item>
+        <item>Surat</item>
+        <item>Vadodara</item>
+        <item>Rajkot</item>
+        <item>Mumbai</item>
+        <item>Delhi</item>
+        <item>Bangalore</item>
+        <item>Hyderabad</item>
+        <item>Chennai</item>
+        <item>Kolkata</item>
+        <item>Pune</item>
+        <item>Jaipur</item>
+        <item>Lucknow</item>
+        <item>Kanpur</item>
+        <item>Nagpur</item>
+        <item>Indore</item>
+        <item>Thane</item>
+        <item>Bhopal</item>
+        <item>Visakhapatnam</item>
+        <item>Patna</item>
+        <item>Ghaziabad</item>
+        <item>Ludhiana</item>
+        <item>Agra</item>
+        <item>Nashik</item>
+        <item>Faridabad</item>
+        <item>Meerut</item>
+        <item>Varanasi</item>
+        <item>Srinagar</item>
+        <item>Aurangabad</item>
+        <item>Dhanbad</item>
+        <item>Amritsar</item>
+        <item>Howrah</item>
+        <item>Raleigh</item>
+        <item>Rajahmundry</item>
+        <item>Vijayawada</item>
+        <item>Guntur</item>
+        <item>Nellore</item>
+        <item>Kurnool</item>
+        <item>Kakinada</item>
+        <item>Tirupati</item>
+    </string-array>
+</resources>

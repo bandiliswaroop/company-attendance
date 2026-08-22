@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New City Name"
+        android:textColor="#191C1E"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif-medium"/>
+
+    <AutoCompleteTextView
+        android:id="@+id/et_city_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="e.g. Rajahmundry"
+        android:inputType="textCapWords"
+        android:padding="12dp"
+        android:background="@drawable/bg_input_field"
+        android:completionThreshold="1"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Assistant Login Details"
+        android:textColor="#191C1E"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif-medium"/>
+
+    <EditText
+        android:id="@+id/et_assistant_username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Username"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:background="@drawable/bg_input_field"/>
+
+    <EditText
+        android:id="@+id/et_assistant_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:background="@drawable/bg_input_field"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Note: This account will have rights to manage workers in this city only."
+        android:textColor="#4C616C"
+        android:textSize="12sp"
+        android:fontFamily="sans-serif-italic"/>
+
+</LinearLayout>
